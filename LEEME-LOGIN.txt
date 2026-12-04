@@ -1,0 +1,10 @@
+LOGIN Y PANEL DEL DOCENTE - Reto Saber
+
+1. Descomprime este zip DENTRO de la carpeta juegov2 (la que tiene package.json) y acepta reemplazar archivos.
+   Reemplaza: src/App.vue, src/main.js, src/router.js, src/logica/almacen.js
+   Agrega:    src/logica/usuarios.js, src/vistas/VistaLogin.vue, src/vistas/VistaAdmin.vue,
+              src/componentes/BarraUsuario.vue, src/estilos/usuarios.css
+   No toca tus cambios de CampoArcade.vue, VistaJuego.vue ni base.css.
+2. Prueba:  npm run dev   y abre http://localhost:8580
+3. Primera vez: usuario docente / clave 1234 (cambiala en Panel del docente > Ajustes).
+4. Para el .exe:  doble clic en "Crear EXE.bat".

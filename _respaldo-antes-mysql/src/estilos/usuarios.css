@@ -1,0 +1,59 @@
+/* ====== Entrada y panel del docente ====== */
+.wrap.ancho { max-width: 1000px; }
+.cabecera .acciones-cabecera { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+.barra-usuario { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
+.barra-usuario .quien { display: grid; text-align: right; line-height: 1.15; }
+.barra-usuario .quien small { color: var(--muted); font-weight: 700; }
+.barra-usuario .ghost { text-decoration: none; color: var(--ink); font-size: 0.9rem; }
+
+.inp {
+  width: 100%; font: inherit; color: var(--ink); background: var(--surface);
+  border: 2px solid var(--line); border-radius: 10px; padding: 10px 12px;
+}
+.inp:focus { border-color: var(--accent); outline: none; }
+.inp.corto { width: auto; min-width: 120px; flex: 0 1 160px; }
+textarea.inp { resize: vertical; }
+
+.acceso { max-width: 460px; margin: 0 auto; display: grid; gap: 14px; }
+.formulario { display: grid; gap: 12px; }
+.formulario label { display: grid; gap: 4px; font-weight: 700; }
+.error-form { color: var(--bad); font-weight: 700; background: var(--bad-bg); border-radius: 10px; padding: 8px 12px; margin: 0; }
+.nota-clave { background: var(--good-bg); border-radius: 10px; padding: 10px 12px; margin: 0; }
+.separador { border: 0; border-top: 2px dashed var(--line); width: 100%; margin: 4px 0; }
+.pequeno { font-size: 0.88rem; }
+
+.admin { gap: 14px; }
+.pestanas { display: flex; flex-wrap: wrap; gap: 8px; }
+.pestana {
+  background: var(--surface); color: var(--ink); border: 2px solid var(--line); border-radius: 10px;
+  padding: 8px 16px; font-family: var(--font-display); font-weight: 700; font-size: 1.05rem;
+}
+.pestana.activa { border-color: var(--accent); box-shadow: 0 3px 0 var(--accent); }
+.panel { display: grid; gap: 14px; }
+.aviso-admin { background: var(--good-bg); border-left: 6px solid var(--good); border-radius: 10px; padding: 10px 14px; margin: 0; font-weight: 700; }
+
+.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.cifra { background: var(--surface); border: 2px solid var(--line); border-radius: 14px; padding: 14px; display: grid; text-align: center; }
+.cifra b { font-family: var(--font-display); font-size: 2.2rem; line-height: 1.1; }
+.cifra span { color: var(--muted); font-weight: 700; }
+
+.lista-simple { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lista-simple li { display: flex; align-items: baseline; gap: 10px; border-bottom: 1px dashed var(--line); padding-bottom: 6px; }
+.lista-simple li span { flex: 1; }
+.lista-simple small { color: var(--muted); }
+
+.fila-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.fila-form .inp:not(.corto) { flex: 1 1 220px; width: auto; }
+.varios { margin-top: 12px; display: grid; gap: 10px; }
+.varios summary { cursor: pointer; font-weight: 700; }
+.filtros { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.filtros label { display: grid; gap: 4px; font-weight: 700; }
+
+.tabla-caja { overflow-x: auto; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); }
+.tabla { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.tabla th, .tabla td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.tabla th { background: var(--bg); font-family: var(--font-display); white-space: nowrap; }
+.tabla td.acciones { white-space: nowrap; display: flex; gap: 6px; align-items: center; }
+.ghost.peligro { color: var(--bad); border-color: var(--bad); }
+.secondary:disabled, .ghost:disabled { opacity: .5; cursor: default; }

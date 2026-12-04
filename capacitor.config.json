@@ -1,0 +1,8 @@
+{
+  "appId": "com.retosaber.matematicas",
+  "appName": "Reto Saber",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#f2f7fc"
+  }
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reto Saber · Matemáticas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<main class="wrap">
+  <header>
+    <h1 class="brand">Reto <mark>Saber</mark></h1>
+    <p class="subbrand">Matemáticas de 1° a 11°</p>
+    <p class="tagline">Elige tu grado y un tema. Atrapa la respuesta correcta, haz crecer a Blobi hasta que explote y gana estrellas.</p>
+  </header>
+
+  <!-- Pantalla de inicio -->
+  <section id="home" class="screen">
+    <div>
+      <div class="step-label">Paso 1 · Tu curso y tu grado</div>
+      <div class="levels grupos" id="grupos" role="group" aria-label="Curso"></div>
+      <div class="grados" id="grados" role="group" aria-label="Grado"></div>
+      <p class="etapa" id="etapa"></p>
+    </div>
+    <div>
+      <div class="step-label">Paso 2 · Cómo quieres jugar</div>
+      <div class="levels" role="group" aria-label="Modo de juego">
+        <button class="level" data-mode="arcade" aria-pressed="true"><b>Arcade</b><span>Mueve la mochila y atrapa la respuesta</span></button>
+        <button class="level" data-mode="quiz" aria-pressed="false"><b>Tranquilo</b><span>Elige la respuesta, sin prisa</span></button>
+      </div>
+    </div>
+    <div>
+      <div class="step-label" id="pasoTema">Paso 3 · Elige un tema</div>
+      <div class="areas" id="temas"></div>
+    </div>
+  </section>
+
+  <!-- Pantalla de juego -->
+  <section id="game" class="screen" hidden>
+    <div class="hud">
+      <button class="ghost" id="quit">Salir</button>
+      <span class="chip" id="areaChip"></span>
+      <div class="stats">
+        <span>Puntos <b id="score">0</b></span>
+        <span>Racha <b id="streak">0</b></span>
+        <span id="livesWrap">Vidas <b id="lives" class="lives"></b></span>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-text" id="progressText"></div>
+      <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progress"><div id="bar"></div></div>
+    </div>
+    <div class="pet-wrap" id="petWrap">
+      <div class="pet-stage" id="petStage">
+        <div class="pet" id="pet"><i class="eye l"></i><i class="eye r"></i><i class="mouth"></i></div>
+      </div>
+      <div class="pet-info"><b>Blobi</b> <span id="petText"></span></div>
+    </div>
+    <article class="card" id="card">
+      <h2 class="question" id="qText"></h2>
+      <div class="options" id="options"></div>
+      <div class="field" id="field" hidden><div class="basket" id="basket"></div></div>
+      <p class="hint" id="hint" hidden>Arrastra la mochila (o usa las flechas ← →) y ponla bajo la respuesta correcta antes de que lleguen abajo.</p>
+      <div class="feedback" id="feedback" aria-live="polite" hidden></div>
+      <button class="primary" id="next" hidden>Siguiente</button>
+    </article>
+  </section>
+
+  <!-- Pantalla de resultado -->
+  <section id="result" class="screen" hidden>
+    <article class="card result">
+      <div class="stars" id="stars" aria-hidden="true"></div>
+      <h2 id="resTitle"></h2>
+      <div class="big" id="resScore"></div>
+      <p id="resPoints" class="muted"></p>
+      <p id="resMsg"></p>
+      <div class="row">
+        <button class="primary" id="again">Jugar otra vez</button>
+        <button class="primary" id="nextTopic" hidden>Siguiente tema →</button>
+        <button class="secondary" id="change">Cambiar tema</button>
+      </div>
+    </article>
+  </section>
+</main>
+
+<script src="temas.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

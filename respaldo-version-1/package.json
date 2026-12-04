@@ -1,0 +1,9 @@
+{
+  "name": "reto-saber-matematicas",
+  "version": "1.0.0",
+  "description": "Reto Saber: juego de matemáticas por grados (1° a 11°)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node pruebas/revisar_temas.js"
+  }
+}

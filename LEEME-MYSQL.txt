@@ -1,0 +1,17 @@
+MYSQL EN RETO SABER
+
+QUE GUARDA MYSQL: usuarios (docente y estudiantes), resultados de cada partida y los temas
+que el docente crea en el Panel del docente > Temas. (Los récords de cada estudiante siguen en el equipo.)
+
+REQUISITOS: MySQL (o MariaDB) instalado y encendido en el equipo, y Node.js.
+
+1. Abre servidor\config.json y pon tu usuario y clave de MySQL:
+   "user": "root", "password": "TU_CLAVE", "database": "retosaber"
+   La base de datos y las tablas se crean solas la primera vez.
+2. Doble clic en "Abrir Reto Saber.bat" (app de escritorio) o corre: npm run servidor  y abre http://localhost:3000
+   En la pantalla de entrada debe decir "Datos guardados en MySQL".
+   Si dice "solo en este equipo", MySQL no respondio: revisa la clave y que el servicio este encendido.
+3. Entra como docente (usuario docente, clave 1234) y cambia la clave en Ajustes.
+4. Para el .exe: doble clic en "Crear EXE.bat". Copia servidor\config.json junto al .exe con el nombre config.json.
+
+Si MySQL no esta, el juego sigue funcionando con datos locales.
